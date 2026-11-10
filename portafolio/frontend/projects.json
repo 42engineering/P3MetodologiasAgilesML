@@ -285,7 +285,7 @@
       "mlflow",
       "docker",
       "javaScript"
-      ],
+    ],
     "githubRepo": "https://github.com/42engineering/P3MetodologiasAgilesML/tree/main/portafolio/projects/P3_tsla",
     "modelInterpretation": "The project compares Simple LSTM architecture and hybrid models combining  CNN and LSTM models.\n\nTechnical indicators were used such as RSI, MACD, ATR, and EMA. with  different time windows were implemented as 5,10 and 20 days to compare the performance. Overall accuracy remains close to 0.50–0.54, suggesting limited predictive power for next-day TSLA direction.  However the release a prediction app was done as a part of the project.",
     "interpretationGraphs": {
@@ -401,6 +401,193 @@
       "launchPredictionEnabled": true,
       "notebookEnabled": true,
       "githubRepoEnabled": true
+    }
+  },
+  {
+    "projectId": "P4",
+    "shortTitle": "Structural Displacement Prediction with CNN",
+    "mainTitle": "Learning Finite Element Structural Responses Using Convolutional Neural Networks",
+    "category": "Deep Learning / Structural Engineering / Finite Element Method / Computer Vision / Surrogate Modeling",
+    "description": "This project explores a convolutional neural network (CNN) as a data-driven surrogate for finite element method (FEM) structural simulations. FEM-generated cases and displacement fields are used to investigate whether a CNN can reproduce spatial structural responses. The workflow includes simulation-data exploration, network training, comparisons between FEM and CNN predictions, error visualization, tolerance-based validation, and sensitivity analyses. The figures also illustrate predictions for new cases.",
+    "technologies": [
+      "Python",
+      "Finite Element Method (FEM)",
+      "Convolutional Neural Networks (CNN)",
+      "Deep Learning",
+      "Structural Analysis",
+      "Scientific Computing",
+      "Numerical Simulation",
+      "Data Visualization",
+      "Model Validation",
+      "Sensitivity Analysis"
+    ],
+    "githubRepo": "",
+    "modelInterpretation": "Finite element simulations provide reference structural responses, while a convolutional neural network is trained to approximate the corresponding displacement patterns. The project examines the distribution of simulation cases and FEM output fields before evaluating the learned surrogate. Training history and test-set comparisons help assess the agreement between FEM and CNN outputs. Spatial error plots, radial displacement profiles, tolerance-sensitivity analysis, and batch-sensitivity analysis provide complementary views of predictive behavior. Visual overlays and lateral views illustrate how CNN predictions compare with numerical reference solutions or can be inspected for new inputs. Quantitative performance claims should be checked against the project notebook.",
+    "interpretationGraphs": {
+      "graphs": [
+        {
+          "path": "/img/P4/P4-casesDistribution.png",
+          "text": "Distribution of the simulated structural cases used to describe the dataset and its coverage.",
+          "enabled": true,
+          "numberImagesPerRow": 1,
+          "size": "100%",
+          "alt": "casesDistribution"
+        },
+        {
+          "path": "/img/P4/P4-femQuartet.png",
+          "text": "A quartet of FEM visualizations presenting representative aspects of the reference structural simulations.",
+          "enabled": true,
+          "numberImagesPerRow": 2,
+          "size": "100%",
+          "alt": "femQuartet"
+        },
+        {
+          "path": "/img/P4/P4-femStressesGrid.png",
+          "text": "Grid of FEM stress-field visualizations, illustrating variations in the simulated structural response.",
+          "enabled": true,
+          "numberImagesPerRow": 1,
+          "size": "100%",
+          "alt": "femStressesGrid"
+        },
+        {
+          "path": "/img/P4/P4-femTopDisplacementGrid.png",
+          "text": "Grid of FEM top-displacement results for different simulation cases.",
+          "enabled": true,
+          "numberImagesPerRow": 1,
+          "size": "100%",
+          "alt": "femTopDisplacementGrid"
+        },
+        {
+          "path": "/img/P4/P4-fem3DGrid.png",
+          "text": "Three-dimensional FEM visualizations showing the structural configurations and/or simulated response fields.",
+          "enabled": true,
+          "numberImagesPerRow": 1,
+          "size": "100%",
+          "alt": "fem3DGrid"
+        }
+      ]
+    },
+    "trainingGraphs": {
+      "graphs": [
+        {
+          "path": "/img/P4/P4-trainingHistory.png",
+          "enabled": true,
+          "numberImagesPerRow": 1,
+          "size": "100%",
+          "alt": "trainingHistory",
+          "text": "Training history of the CNN surrogate, used to inspect model learning and validation behavior.",
+          "textEnabled": true
+        }
+      ]
+    },
+    "mainGraphs": {
+      "graphs": [
+        {
+          "path": "/img/P4/P4-testFemVsCnn.png",
+          "enabled": true,
+          "numberImagesPerRow": 1,
+          "size": "100%",
+          "alt": "testFemVsCnn",
+          "text": "Comparison of FEM reference outputs and CNN predictions on test cases.",
+          "textEnabled": true
+        },
+        {
+          "path": "/img/P4/P4-testFemVsCnnSample0005.png",
+          "enabled": true,
+          "numberImagesPerRow": 1,
+          "size": "100%",
+          "alt": "testFemVsCnnSample0005",
+          "text": "Detailed FEM-versus-CNN comparison for test sample 0005.",
+          "textEnabled": true
+        },
+        {
+          "path": "/img/P4/P4-femVsCnnUz.png",
+          "enabled": true,
+          "numberImagesPerRow": 1,
+          "size": "100%",
+          "alt": "femVsCnnUz",
+          "text": "Comparison of the FEM and CNN predictions for the vertical displacement component Uz.",
+          "textEnabled": true
+        },
+        {
+          "path": "/img/P4/P4-validationToleranceSensitivity.png",
+          "enabled": true,
+          "numberImagesPerRow": 2,
+          "size": "100%",
+          "alt": "validationToleranceSensitivity",
+          "text": "Sensitivity of validation outcomes to the selected prediction-error tolerance.",
+          "textEnabled": true
+        },
+        {
+          "path": "/img/P4/P4-radialDisplacement.png",
+          "enabled": true,
+          "numberImagesPerRow": 2,
+          "size": "100%",
+          "alt": "radialDisplacement",
+          "text": "Radial displacement profile used to examine how predicted and reference deformation vary with spatial position.",
+          "textEnabled": true
+        },
+        {
+          "path": "/img/P4/P4-spatialError3D.png",
+          "enabled": true,
+          "numberImagesPerRow": 1,
+          "size": "100%",
+          "alt": "spatialError3D",
+          "text": "Three-dimensional visualization of the spatial distribution of prediction error.",
+          "textEnabled": true
+        },
+        {
+          "path": "/img/P4/P4-testFemVsCnnAcceptableError.png",
+          "enabled": true,
+          "numberImagesPerRow": 1,
+          "size": "100%",
+          "alt": "testFemVsCnnAcceptableError",
+          "text": "FEM-versus-CNN test comparison highlighting predictions in relation to an acceptable-error criterion.",
+          "textEnabled": true
+        },
+        {
+          "path": "/img/P4/P4-newPredictionLateral.png",
+          "enabled": true,
+          "numberImagesPerRow": 1,
+          "size": "100%",
+          "alt": "newPredictionLateral",
+          "text": "Lateral view of the structural displacement prediction for a new case.",
+          "textEnabled": true
+        },
+        {
+          "path": "/img/P4/P4-batchSensitivity.png",
+          "enabled": true,
+          "numberImagesPerRow": 2,
+          "size": "100%",
+          "alt": "batchSensitivity",
+          "text": "Sensitivity analysis exploring how the training batch configuration affects model behavior.",
+          "textEnabled": true
+        }
+      ]
+    },
+    "prediction": {
+      "imagePath": "/img/P4/P4-newPredictionOverlay.png",
+      "imageAlt": "Overlay visualization of a new structural displacement prediction",
+      "text": "Preview of a new CNN-based structural response prediction, displayed as an overlay to help inspect the predicted displacement pattern. An interactive prediction application is not yet available.",
+      "launchUrl": "",
+      "buttonText": "Launch Prediction App",
+      "buttonEnabled": false,
+      "layout": {
+        "enabled": true,
+        "numberImagesPerRow": 1,
+        "size": "100%"
+      }
+    },
+    "notebookLink": "",
+    "notebookLinkEnabled": false,
+    "githubRepoEnabled": false,
+    "continueExploring": {
+      "enabled": false,
+      "title": "Continue Exploring",
+      "text": "Source code, the implementation notebook, and a live prediction application are not yet publicly available.",
+      "launchPredictionEnabled": false,
+      "notebookEnabled": false,
+      "githubRepoEnabled": false
     }
   }
 ]

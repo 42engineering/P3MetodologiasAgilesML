@@ -8,7 +8,7 @@ The dataset contains continuous numerical variables related to market behavior:
 
 * Open
 * High
-* Low\
+* Low
 * Close
 * Volume
 
