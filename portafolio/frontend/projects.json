@@ -427,19 +427,11 @@
     "interpretationGraphs": {
       "graphs": [
         {
-          "path": "/img/P4/P4-casesDistribution.png",
-          "text": "Distribution of the simulated structural cases used to describe the dataset and its coverage.",
+          "path": "/img/P4/P4-femQuartet.png",
+          "text": "Initail simulation with center force and results in stress and displacements.",
           "enabled": true,
           "numberImagesPerRow": 1,
-          "size": "100%",
-          "alt": "casesDistribution"
-        },
-        {
-          "path": "/img/P4/P4-femQuartet.png",
-          "text": "A quartet of FEM visualizations presenting representative aspects of the reference structural simulations.",
-          "enabled": true,
-          "numberImagesPerRow": 2,
-          "size": "100%",
+          "size": "200%",
           "alt": "femQuartet"
         },
         {
@@ -457,6 +449,14 @@
           "numberImagesPerRow": 1,
           "size": "100%",
           "alt": "femTopDisplacementGrid"
+        },
+        {
+          "path": "/img/P4/P4-casesDistribution.png",
+          "text": "Distribution of the simulated structural cases used to describe the dataset and its coverage.",
+          "enabled": true,
+          "numberImagesPerRow": 1,
+          "size": "100%",
+          "alt": "casesDistribution"
         },
         {
           "path": "/img/P4/P4-fem3DGrid.png",
@@ -556,7 +556,7 @@
           "textEnabled": true
         },
         {
-          "path": "/img/P4/P4-batchSensitivity.png",
+          "path": "/img/P4/P4-validationToleranceSensitivity.png",
           "enabled": true,
           "numberImagesPerRow": 2,
           "size": "100%",
