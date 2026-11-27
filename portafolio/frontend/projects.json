@@ -408,7 +408,7 @@
     "shortTitle": "Displacement/Stress Field Prediction with CNN",
     "mainTitle": "Structural field displacement prediction using a Deep Learning Convolutional Neural Networks (CNN) applied to FEA Stress simulations.",
     "category": "Deep Learning / Stress Engineering / Finite Element Method / CNN",
-    "description": "A Deep Learning model based on 3D stress simulation applied to a  Convolutional Neural Network (CNN), implemented in PyTorch, to predict the structural displacement behavior of structure with arcs under different loading conditions. The model aims to approximate Finite Element Method (FEM) simulations by predicting three-dimensional displacement fields (u_x, u_y, u_z) from the magnitude and spatial position of an applied vertical force. ",
+    "description": "A Deep Learning model based on 3D stress simulation applied to a  Convolutional Neural Network (CNN), implemented in PyTorch, to predict the structural displacement behavior of desing with arcs under different loading conditions. The model aims to approximate Finite Element Method (FEM) simulations by predicting three-dimensional displacement fields (u_x, u_y, u_z) from the magnitude and spatial position of an applied vertical force and Von Misses stresses.",
     "technologies": [
       "Python",
       "Pytorch",
@@ -423,9 +423,18 @@
       "Sensitivity Analysis"
     ],
     "githubRepo": "",
-    "modelInterpretation": "Finite element simulations provide reference structural responses, while a convolutional neural network is trained to approximate the corresponding displacement patterns. The project examines the distribution of simulation cases and FEM output fields before evaluating the learned surrogate. Training history and test-set comparisons help assess the agreement between FEM and CNN outputs. Spatial error plots, radial displacement profiles, tolerance-sensitivity analysis, and batch-sensitivity analysis provide complementary views of predictive behavior. Visual overlays and lateral views illustrate how CNN predictions compare with numerical reference solutions or can be inspected for new inputs. Quantitative performance claims should be checked against the project notebook.",
+    "modelInterpretation": "A Deep Learning model based on 3D stress simulation applied to a  Convolutional Neural Network (CNN), implemented in PyTorch, to predict the structural displacement behavior of desing with arcs under different loading conditions. The model aims to approximate Finite Element Method (FEM) simulations by predicting three-dimensional displacement fields (u_x, u_y, u_z) from the magnitude and spatial position of an applied vertical force and Von Misses stresses.",
     "interpretationGraphs": {
       "graphs": [
+                {
+          "path": "/gif/P4/P4-meshAnimation.gif",
+          "enabled": true,
+          "numberImagesPerRow": 1,
+          "size": "50%",
+          "alt": "spatialError3D",
+          "text": "Three-dimensional visualization of the spatial distribution of prediction error.",
+          "textEnabled": true
+        },
         {
           "path": "/img/P4/P4-femQuartet.png",
           "text": "Initail simulation with center force and results in stress and displacements.",
@@ -529,15 +538,6 @@
           "textEnabled": true
         },
         {
-          "path": "/img/P4/P4-spatialError3D.png",
-          "enabled": true,
-          "numberImagesPerRow": 1,
-          "size": "100%",
-          "alt": "spatialError3D",
-          "text": "Three-dimensional visualization of the spatial distribution of prediction error.",
-          "textEnabled": true
-        },
-        {
           "path": "/img/P4/P4-testFemVsCnnAcceptableError.png",
           "enabled": true,
           "numberImagesPerRow": 1,
@@ -554,22 +554,13 @@
           "alt": "newPredictionLateral",
           "text": "Lateral view of the structural displacement prediction for a new case.",
           "textEnabled": true
-        },
-        {
-          "path": "/img/P4/P4-validationToleranceSensitivity.png",
-          "enabled": true,
-          "numberImagesPerRow": 2,
-          "size": "100%",
-          "alt": "batchSensitivity",
-          "text": "Sensitivity analysis exploring how the training batch configuration affects model behavior.",
-          "textEnabled": true
         }
       ]
     },
     "prediction": {
-      "imagePath": "/gif/P4/P4-meshAnimation.gif",
-      "imageAlt": "FEA mesh for structural displacement prediction",
-      "text": "FEA mesh for structural displacement/stress prediction",
+      "imagePath": "/gif/P4/P4-predictionDisplacement.gif",
+      "imageAlt": "CNN prediction",
+      "text": "Nodal prediction of the CNN displacement",
       "launchUrl": "",
       "buttonText": "Launch Prediction App",
       "buttonEnabled": false,
