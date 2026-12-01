@@ -408,7 +408,7 @@
     "shortTitle": "Displacement/Stress Field Prediction with CNN",
     "mainTitle": "Structural field displacement prediction using a Deep Learning Convolutional Neural Networks (CNN) applied to FEA Stress simulations.",
     "category": "Deep Learning / Stress Engineering / Finite Element Method / CNN",
-    "description": "A Deep Learning model based on 3D stress simulation applied to a  Convolutional Neural Network (CNN), implemented in PyTorch, to predict the structural displacement behavior of desing with arcs under different loading conditions. The model aims to approximate Finite Element Method (FEM) simulations by predicting three-dimensional displacement fields (u_x, u_y, u_z) from the magnitude and spatial position of an applied vertical force and Von Misses stresses.",
+    "description": "This project present a Deep Learning model based on 3D stress simulations applied to a Convolutional Neural Network (CNN), implemented in PyTorch, to predict the structural displacement behavior of a desing with arcs under different loading conditions. The model aims to approximate Finite Element Method (FEM) simulations by predicting three-dimensional displacement fields from the magnitude and spatial position of an applied vertical force and Von Misses stresses.",
     "technologies": [
       "Python",
       "Pytorch",
@@ -432,12 +432,12 @@
           "numberImagesPerRow": 1,
           "size": "50%",
           "alt": "spatialError3D",
-          "text": "Three-dimensional visualization of the spatial distribution of prediction error.",
+          "text": "3D mesh for element finita analysis",
           "textEnabled": true
         },
         {
           "path": "/img/P4/P4-femQuartet.png",
-          "text": "Initail simulation with center force and results in stress and displacements.",
+          "text": "Initial simulation with center force with the response and results in stress and displacements.",
           "enabled": true,
           "numberImagesPerRow": 1,
           "size": "200%",
@@ -445,7 +445,7 @@
         },
         {
           "path": "/img/P4/P4-femStressesGrid.png",
-          "text": "Grid of FEM stress-field visualizations, illustrating variations in the simulated structural response.",
+          "text": "Several examples of FEM simulations used to train the CNN neural network applying differents conditions, illustrating variations in the simulated structural response.",
           "enabled": true,
           "numberImagesPerRow": 1,
           "size": "100%",
@@ -453,7 +453,7 @@
         },
         {
           "path": "/img/P4/P4-femTopDisplacementGrid.png",
-          "text": "Grid of FEM top-displacement results for different simulation cases.",
+          "text": "Top view of the displacement results for different simulation cases and response.  The black point represent te application porint of the force.",
           "enabled": true,
           "numberImagesPerRow": 1,
           "size": "100%",
@@ -521,8 +521,8 @@
         },
         {
           "path": "/img/P4/P4-validationToleranceSensitivity.png",
-          "enabled": true,
-          "numberImagesPerRow": 2,
+          "enabled": false,
+          "numberImagesPerRow": 1,
           "size": "100%",
           "alt": "validationToleranceSensitivity",
           "text": "Sensitivity of validation outcomes to the selected prediction-error tolerance.",
@@ -531,7 +531,7 @@
         {
           "path": "/img/P4/P4-radialDisplacement.png",
           "enabled": true,
-          "numberImagesPerRow": 2,
+          "numberImagesPerRow": 1,
           "size": "100%",
           "alt": "radialDisplacement",
           "text": "Radial displacement profile used to examine how predicted and reference deformation vary with spatial position.",
