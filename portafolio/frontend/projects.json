@@ -133,7 +133,8 @@
       "launchPredictionEnabled": true,
       "notebookEnabled": true,
       "githubRepoEnabled": true
-    }
+    },
+    "displayOrder": 4
   },
   {
     "projectId": "P2",
@@ -265,7 +266,8 @@
       "launchPredictionEnabled": true,
       "notebookEnabled": true,
       "githubRepoEnabled": true
-    }
+    },
+    "displayOrder": 2
   },
   {
     "projectId": "P3",
@@ -401,7 +403,8 @@
       "launchPredictionEnabled": true,
       "notebookEnabled": true,
       "githubRepoEnabled": true
-    }
+    },
+    "displayOrder": 3
   },
   {
     "projectId": "P4",
@@ -426,7 +429,7 @@
     "modelInterpretation": "A Deep Learning model based on 3D stress simulation applied to a  Convolutional Neural Network (CNN), implemented in PyTorch, to predict the structural displacement behavior of desing with arcs under different loading conditions. The model aims to approximate Finite Element Method (FEM) simulations by predicting three-dimensional displacement fields (u_x, u_y, u_z) from the magnitude and spatial position of an applied vertical force and Von Misses stresses.",
     "interpretationGraphs": {
       "graphs": [
-                {
+        {
           "path": "/gif/P4/P4-meshAnimation.gif",
           "enabled": true,
           "numberImagesPerRow": 1,
@@ -580,6 +583,7 @@
       "launchPredictionEnabled": false,
       "notebookEnabled": false,
       "githubRepoEnabled": false
-    }
+    },
+    "displayOrder": 1
   }
 ]

@@ -7,6 +7,33 @@ function setTextIfExists(id, value) {
     }
 }
 
+function sortProjects(projects) {
+    return [...projects].sort((a, b) => {
+        const aOrder = Number(a.displayOrder);
+        const bOrder = Number(b.displayOrder);
+        const normalizedA = Number.isFinite(aOrder) && a.displayOrder != null ? aOrder : Infinity;
+        const normalizedB = Number.isFinite(bOrder) && b.displayOrder != null ? bOrder : Infinity;
+        return normalizedA - normalizedB;
+    });
+}
+
+function createProjectImage(project) {
+    const imagePath = project.prediction?.imagePath;
+    if (!imagePath) return null;
+
+    const wrapper = document.createElement("div");
+    wrapper.className = "project-image";
+
+    const image = document.createElement("img");
+    image.src = imagePath;
+    image.alt = project.prediction?.imageAlt || `${project.shortTitle || "Project"} preview`;
+    image.loading = "lazy";
+    image.decoding = "async";
+
+    wrapper.appendChild(image);
+    return wrapper;
+}
+
 function renderGeneralText(general) {
     
     setTextIfExists("logoText", general.logoTex || "MyPortafolio");
@@ -53,7 +80,7 @@ async function loadPortfolio() {
 
         projectsList.innerHTML = "";
 
-        projects.forEach((project) => {
+        sortProjects(projects).forEach((project) => {
             const item = document.createElement("article");
             item.className = "project-item";
 
@@ -102,6 +129,10 @@ async function loadPortfolio() {
                     </div>
                 </div>
             `;
+
+            const projectMeta = item.querySelector(".project-meta");
+            const projectImage = createProjectImage(project);
+            if (projectMeta && projectImage) projectMeta.appendChild(projectImage);
 
             projectsList.appendChild(item);
         });
